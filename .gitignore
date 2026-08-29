@@ -1,0 +1,11 @@
+# 依赖与构建产物
+node_modules/
+lib/*.map
+
+# 本地预览图（仅用于对照，不进仓库）
+prewiew/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.log
