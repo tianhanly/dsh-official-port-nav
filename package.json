@@ -8,7 +8,7 @@
     "cordis.patch.yml",
     "dsh-client.js",
     "README.md",
-    "README.en.md",
+    "README.zh.md",
     "docs"
   ],
   "dsh": {
