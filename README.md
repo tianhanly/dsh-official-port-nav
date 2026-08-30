@@ -1,5 +1,8 @@
 # dsh-official-port-nav
 
+[![English](https://img.shields.io/badge/English-blue)](README.md)
+[![中文](https://img.shields.io/badge/中文-blue)](README.zh.md)
+
 A **DSH (DeepSeek Harness) plugin** that replicates DeepSeek Web's conversation quick-navigation feature.
 
 A minimal minimap lives on the far right of the chat: a vertical strip of capsule bars when collapsed. Hover it and a message-index panel fades in around the bars without moving them; click any entry to jump instantly to that message with a flash highlight. While you scroll the conversation, the bar mapping and the blue "current" marker follow in real time — a pixel-faithful match to the official DeepSeek experience.

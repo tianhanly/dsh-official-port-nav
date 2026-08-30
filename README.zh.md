@@ -1,5 +1,8 @@
 # dsh-official-port-nav
 
+[![English](https://img.shields.io/badge/English-blue)](README.md)
+[![中文](https://img.shields.io/badge/中文-blue)](README.zh.md)
+
 DeepSeek 网页端「对话快速定位导航」的 **DSH 动态 Cordis 插件** 复刻版。
 
 聊天区最右侧一条极简 minimap：收起时是一条竖排横杠，悬停原地淡出展开消息索引面板，点击任意一条瞬间跳转到对应消息并闪亮提示，滚动聊天时**映射与蓝色定位实时跟随**，和 DeepSeek 官方效果一比一。
