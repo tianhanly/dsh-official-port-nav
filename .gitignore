@@ -5,6 +5,9 @@ lib/*.map
 # 本地预览图（仅用于对照，不进仓库）
 prewiew/
 
+# 本地打包产物
+*.tgz
+
 # 系统 / 编辑器
 .DS_Store
 Thumbs.db
